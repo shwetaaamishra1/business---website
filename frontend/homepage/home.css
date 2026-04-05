@@ -11,10 +11,10 @@ html,body{
     /* background-color: black; */
     
 }
-#landing {
-    /* background-color: blue; */
+ #logo {
+    background-color: blue; 
     height: 200px;
-    width:200px;
+    width:100%;
      display:flex;
     justify-content: center;
     align-items: center;
@@ -34,7 +34,7 @@ html,body{
         transform: scale(1) rotate(360deg) translate(-500px,-200px);
        
     }
-}
+}  
 
 .hidden{
     display: none;

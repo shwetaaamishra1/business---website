@@ -6,18 +6,18 @@ setTimeout(() => {
 
     // Stop animation
     logo.style.animation = "none";
-    logo.style.transform = "none";
-
-    // Resize for navbar
-    logo.style.width = "60px";
 
     // Move logo into navbar
     navbar.appendChild(logo);
 
+    // Set final size + position
+    logo.style.width = "60px";
+    logo.style.marginLeft = "10px";
+
     // Show dashboard
     document.getElementById("dashboard").classList.remove("hidden");
 
-    // Remove landing AFTER moving logo
+    // Remove landing
     document.getElementById("landing").style.display = "none";
 
 }, 3000);
