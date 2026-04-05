@@ -1,0 +1,59 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}  
+
+html,body{
+    height:100vh;
+    width: 100%;
+   
+    /* background-color: black; */
+    
+}
+#landing {
+    /* background-color: blue; */
+    height: 200px;
+    width:200px;
+     display:flex;
+    justify-content: center;
+    align-items: center;
+    animation: logoanim 3s forwards;
+}
+
+@keyframes logoanim{
+    0%{
+        transform: scale(0) rotate(0);
+   
+    }
+    35%{
+        transform: scale(0.5) rotate(180deg);
+        
+    }
+    100%{
+        transform: scale(1) rotate(360deg) translate(-500px,-200px);
+       
+    }
+}
+
+.hidden{
+    display: none;
+}
+#dashboard{
+    width: 100%;
+    /* background-color: blue; */
+}
+.navbar{
+    
+    height: 80px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background-color: rgb(75, 119, 169);
+}
+.navbar  img{
+    padding: 10px 10px;
+    height: 80px;
+    width:80px;
+    border-radius: 50px;
+}
